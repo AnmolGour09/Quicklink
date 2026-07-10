@@ -13,6 +13,9 @@ app.use("/api/url", urlRoutes);
 // THIS ROUTE MUST EXIST
 app.get("/:shortCode", redirectUrl);
 
-app.listen(5000, () => {
-    console.log("Server running on port 5000");
+// Replace lines 16-18 with this:
+const PORT = process.env.PORT || 5000;
+
+app.listen(PORT, () => {
+    console.log(`Server running on port ${PORT}`);
 });
