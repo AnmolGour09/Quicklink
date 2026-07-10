@@ -8,12 +8,16 @@ const app = express();
 app.use(cors());
 app.use(express.json());
 
+// Add this line
+app.get("/", (req, res) => {
+    res.send("QuickLink Backend Running 🚀");
+});
+
 app.use("/api/url", urlRoutes);
 
 // THIS ROUTE MUST EXIST
 app.get("/:shortCode", redirectUrl);
 
-// Replace lines 16-18 with this:
 const PORT = process.env.PORT || 5000;
 
 app.listen(PORT, () => {
