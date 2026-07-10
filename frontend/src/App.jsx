@@ -15,21 +15,19 @@ function App() {
       });
 
       const short =
-        `http://localhost:5000/${response.data.shortCode}`;
+        `https://quicklink-backend-f6xy.onrender.com/${response.data.shortCode}`;
 
       setShortUrl(short);
 
     } catch (error) {
 
       console.log(error);
-
       alert("Something went wrong");
 
     }
   };
 
   return (
-
     <div className="min-h-screen bg-slate-900 flex items-center justify-center px-4">
 
       <div className="bg-slate-800 p-8 rounded-xl shadow-xl w-full max-w-2xl">
@@ -49,9 +47,7 @@ function App() {
       </div>
 
     </div>
-
   );
-
 }
 
 export default App;
